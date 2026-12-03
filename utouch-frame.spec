@@ -5,7 +5,7 @@
 
 Name:           utouch-frame
 Version:        2.5.0
-Release:        1
+Release:        2
 License:        GPL-3.0
 Summary:        Touch frame library
 Url:            https://launchpad.net/frame
